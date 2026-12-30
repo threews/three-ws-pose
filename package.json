@@ -37,15 +37,15 @@
 		"three.ws",
 		"ai-agents"
 	],
-	"author": "nirholas <support@three.ws>",
+	"author": "three.ws <support@three.ws>",
 	"license": "Apache-2.0",
-	"homepage": "https://nirholas.github.io/three-ws-pose/",
+	"homepage": "https://threews.github.io/three-ws-pose/",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/nirholas/three-ws-pose.git"
+		"url": "git+https://github.com/threews/three-ws-pose.git"
 	},
 	"bugs": {
-		"url": "https://github.com/nirholas/three-ws-pose/issues"
+		"url": "https://github.com/threews/three-ws-pose/issues"
 	},
 	"engines": {
 		"node": "^22.20.0 || >=24.5.0"

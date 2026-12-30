@@ -375,27 +375,27 @@ video, use `@three-ws/mocap`.
 <!-- three.ws:growth -->
 ## Support the project
 
-If three-ws-pose saves you time, **[star it on GitHub](https://github.com/nirholas/three-ws-pose)**. Stars are how other developers and AI agents find the repositories worth trusting, and they cost you one click.
+If three-ws-pose saves you time, **[star it on GitHub](https://github.com/threews/three-ws-pose)**. Stars are how other developers and AI agents find the repositories worth trusting, and they cost you one click.
 
-Know someone who would use it? [Post on X](https://twitter.com/intent/tweet?text=three-ws-pose%3A%20Deterministic%2C%20named%20pose%20seeds%20for%20rigged%203D%20avatars&url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fthree-ws-pose) · [Share on Bluesky](https://bsky.app/intent/compose?text=three-ws-pose%3A%20Deterministic%2C%20named%20pose%20seeds%20for%20rigged%203D%20avatars%20https%3A%2F%2Fgithub.com%2Fnirholas%2Fthree-ws-pose) · [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fthree-ws-pose) · [Submit to Hacker News](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fnirholas%2Fthree-ws-pose&t=three-ws-pose%3A%20Deterministic%2C%20named%20pose%20seeds%20for%20rigged%203D%20avatars) · [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fthree-ws-pose&title=three-ws-pose%3A%20Deterministic%2C%20named%20pose%20seeds%20for%20rigged%203D%20avatars)
+Know someone who would use it? [Post on X](https://twitter.com/intent/tweet?text=three-ws-pose%3A%20Deterministic%2C%20named%20pose%20seeds%20for%20rigged%203D%20avatars&url=https%3A%2F%2Fgithub.com%2Fthreews%2Fthree-ws-pose) · [Share on Bluesky](https://bsky.app/intent/compose?text=three-ws-pose%3A%20Deterministic%2C%20named%20pose%20seeds%20for%20rigged%203D%20avatars%20https%3A%2F%2Fgithub.com%2Fthreews%2Fthree-ws-pose) · [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fthreews%2Fthree-ws-pose) · [Submit to Hacker News](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fthreews%2Fthree-ws-pose&t=three-ws-pose%3A%20Deterministic%2C%20named%20pose%20seeds%20for%20rigged%203D%20avatars) · [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fthreews%2Fthree-ws-pose&title=three-ws-pose%3A%20Deterministic%2C%20named%20pose%20seeds%20for%20rigged%203D%20avatars)
 
 ## Built for AI agents too
 
-Coding agents and LLM tooling can read this repo directly: [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt), [llms-full.txt](./llms-full.txt). Point an agent at `https://github.com/nirholas/three-ws-pose` and it has the context it needs.
+Coding agents and LLM tooling can read this repo directly: [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt), [llms-full.txt](./llms-full.txt). Point an agent at `https://github.com/threews/three-ws-pose` and it has the context it needs.
 
 ## More from the same author
 
-- [All repositories by nirholas](https://github.com/nirholas/nirholas#readme): the full catalog, grouped by topic
+- [All three.ws repositories](https://github.com/threews): the full catalog, grouped by topic
 - [three.ws](https://three.ws): the platform for 3D AI agents with Solana wallets, a skill marketplace and x402 payments
-- Questions or ideas: [open an issue](https://github.com/nirholas/three-ws-pose/issues) or [start a discussion](https://github.com/nirholas/three-ws-pose/discussions)
+- Questions or ideas: [open an issue](https://github.com/threews/three-ws-pose/issues) or [start a discussion](https://github.com/threews/three-ws-pose/discussions)
 
 ## Contributors
 
-[![Contributors](https://contrib.rocks/image?repo=nirholas/three-ws-pose)](https://github.com/nirholas/three-ws-pose/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=threews/three-ws-pose)](https://github.com/threews/three-ws-pose/graphs/contributors)
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nirholas/three-ws-pose&type=Date)](https://www.star-history.com/#nirholas/three-ws-pose&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=threews/three-ws-pose&type=Date)](https://www.star-history.com/#threews/three-ws-pose&Date)
 
 <!-- /three.ws:growth -->
 
@@ -404,9 +404,9 @@ Coding agents and LLM tooling can read this repo directly: [AGENTS.md](./AGENTS.
 
 [three.ws](https://three.ws) is a platform for 3D AI agents with Solana wallets: avatars, a skill marketplace, x402 payments and more than seventy MCP servers. `@three-ws/pose` is one package from it.
 
-- Documentation site: https://nirholas.github.io/three-ws-pose/
+- Documentation site: https://threews.github.io/three-ws-pose/
 - npm: https://www.npmjs.com/package/@three-ws/pose
-- Canonical source: https://github.com/nirholas/three.ws (this repository is a generated mirror of `packages/pose`)
+- Canonical source: https://github.com/threews/three.ws (this repository is a generated mirror of `packages/pose`)
 - Agent-readable summary: [llms.txt](./llms.txt) and [AGENTS.md](./AGENTS.md)
-- Issues and ideas: https://github.com/nirholas/three-ws-pose/issues
+- Issues and ideas: https://github.com/threews/three-ws-pose/issues
 <!-- /three.ws:ecosystem -->

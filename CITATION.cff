@@ -4,7 +4,7 @@ title: "@three-ws/pose"
 abstract: "Deterministic, named pose seeds for rigged 3D avatars. Map a natural-language prompt to a stable seed + full Euler joint-rotation map from the three.ws pose-studio preset library."
 version: 0.2.1
 license: Apache-2.0
-repository-code: "https://github.com/nirholas/three-ws-pose"
+repository-code: "https://github.com/threews/three-ws-pose"
 url: "https://three.ws"
 authors:
   - name: three.ws

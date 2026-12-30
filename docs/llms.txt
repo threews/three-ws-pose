@@ -6,14 +6,14 @@
 
 ## Docs
 
-- [README](https://github.com/nirholas/three-ws-pose/blob/main/README.md): install, configuration, full reference
-- [Documentation site](https://nirholas.github.io/three-ws-pose/): the README as a web page
-- [Full text for LLMs](https://nirholas.github.io/three-ws-pose/llms-full.txt): README inlined
-- [AGENTS.md](https://github.com/nirholas/three-ws-pose/blob/main/AGENTS.md): guidance for coding agents
+- [README](https://github.com/threews/three-ws-pose/blob/main/README.md): install, configuration, full reference
+- [Documentation site](https://threews.github.io/three-ws-pose/): the README as a web page
+- [Full text for LLMs](https://threews.github.io/three-ws-pose/llms-full.txt): README inlined
+- [AGENTS.md](https://github.com/threews/three-ws-pose/blob/main/AGENTS.md): guidance for coding agents
 
 ## Project
 
-- [Source](https://github.com/nirholas/three-ws-pose)
+- [Source](https://github.com/threews/three-ws-pose)
 - [npm](https://www.npmjs.com/package/@three-ws/pose)
 - [three.ws](https://three.ws): the platform this is part of
-- [Issues](https://github.com/nirholas/three-ws-pose/issues)
+- [Issues](https://github.com/threews/three-ws-pose/issues)

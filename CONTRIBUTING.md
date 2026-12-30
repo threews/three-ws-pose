@@ -4,14 +4,14 @@ Thanks for helping. Small, focused changes land fastest.
 
 ## Ways to contribute
 
-- **Report a bug** with the [bug form](https://github.com/nirholas/three-ws-pose/issues/new?template=bug.yml). Include the version, your Node version and the smallest reproduction you can.
-- **Propose a feature** with the [feature form](https://github.com/nirholas/three-ws-pose/issues/new?template=feature.yml). Describe the problem first, then the change.
+- **Report a bug** with the [bug form](https://github.com/threews/three-ws-pose/issues/new?template=bug.yml). Include the version, your Node version and the smallest reproduction you can.
+- **Propose a feature** with the [feature form](https://github.com/threews/three-ws-pose/issues/new?template=feature.yml). Describe the problem first, then the change.
 - **Fix something** with a pull request. Run the tests before you open it.
 
 ## Local setup
 
 ```bash
-git clone https://github.com/nirholas/three-ws-pose.git
+git clone https://github.com/threews/three-ws-pose.git
 cd three-ws-pose
 npm install
 npm test

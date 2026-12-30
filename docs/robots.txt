@@ -31,4 +31,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://nirholas.github.io/three-ws-pose/sitemap.xml
+Sitemap: https://threews.github.io/three-ws-pose/sitemap.xml

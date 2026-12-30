@@ -5,21 +5,21 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>@three-ws/pose: Deterministic, named pose seeds for rigged 3D avatars</title>
 <meta name="description" content="Deterministic, named pose seeds for rigged 3D avatars. Map a natural-language prompt to a stable seed + full Euler joint-rotation map from the three.ws pose-studio preset library.">
-<link rel="canonical" href="https://nirholas.github.io/three-ws-pose/">
+<link rel="canonical" href="https://threews.github.io/three-ws-pose/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="three.ws">
 <meta property="og:title" content="@three-ws/pose">
 <meta property="og:description" content="Deterministic, named pose seeds for rigged 3D avatars. Map a natural-language prompt to a stable seed + full Euler joint-rotation map from the three.ws pose-studio preset library.">
-<meta property="og:url" content="https://nirholas.github.io/three-ws-pose/">
-<meta property="og:image" content="https://nirholas.github.io/three-ws-pose/og.png">
+<meta property="og:url" content="https://threews.github.io/three-ws-pose/">
+<meta property="og:image" content="https://threews.github.io/three-ws-pose/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="@three-ws/pose">
 <meta name="twitter:description" content="Deterministic, named pose seeds for rigged 3D avatars. Map a natural-language prompt to a stable seed + full Euler joint-rotation map from the three.ws pose-studio preset library.">
-<meta name="twitter:image" content="https://nirholas.github.io/three-ws-pose/og.png">
+<meta name="twitter:image" content="https://threews.github.io/three-ws-pose/og.png">
 <meta name="keywords" content="3d, pose, rig, skeleton, joint-rotation, avatar, humanoid, deterministic, seed, gltf, glb, three.ws, ai-agents">
 <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
 <link rel="icon" href="https://three.ws/three-ws-mcp-icon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"@three-ws/pose","description":"Deterministic, named pose seeds for rigged 3D avatars. Map a natural-language prompt to a stable seed + full Euler joint-rotation map from the three.ws pose-studio preset library.","codeRepository":"https://github.com/nirholas/three-ws-pose","programmingLanguage":"JavaScript","license":"https://spdx.org/licenses/Apache-2.0.html","version":"0.2.1","url":"https://nirholas.github.io/three-ws-pose/","author":{"@type":"Organization","name":"three.ws","url":"https://three.ws"},"keywords":"3d, pose, rig, skeleton, joint-rotation, avatar, humanoid, deterministic, seed, gltf, glb, three.ws, ai-agents"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"@three-ws/pose","description":"Deterministic, named pose seeds for rigged 3D avatars. Map a natural-language prompt to a stable seed + full Euler joint-rotation map from the three.ws pose-studio preset library.","codeRepository":"https://github.com/threews/three-ws-pose","programmingLanguage":"JavaScript","license":"https://spdx.org/licenses/Apache-2.0.html","version":"0.2.1","url":"https://threews.github.io/three-ws-pose/","author":{"@type":"Organization","name":"three.ws","url":"https://three.ws"},"keywords":"3d, pose, rig, skeleton, joint-rotation, avatar, humanoid, deterministic, seed, gltf, glb, three.ws, ai-agents"}</script>
 <style>:root{--bg:#fff;--fg:#111418;--mut:#586069;--line:#e3e6ea;--acc:#2563eb;--code:#f4f6f8;--card:#fafbfc}
 @media(prefers-color-scheme:dark){:root{--bg:#0b0d10;--fg:#e8eaed;--mut:#9aa3ad;--line:#232830;--acc:#6ea0ff;--code:#14181d;--card:#10141a}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -58,14 +58,14 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 </head>
 <body>
 <header class="bar"><div class="bar-in">
-<a class="brand" href="https://nirholas.github.io/three-ws-pose/">@three-ws/pose</a>
-<nav aria-label="Project links"><a href="https://github.com/nirholas/three-ws-pose">GitHub</a><a href="https://www.npmjs.com/package/@three-ws/pose">npm</a><a href="llms.txt">llms.txt</a><a href="https://three.ws">three.ws</a></nav>
+<a class="brand" href="https://threews.github.io/three-ws-pose/">@three-ws/pose</a>
+<nav aria-label="Project links"><a href="https://github.com/threews/three-ws-pose">GitHub</a><a href="https://www.npmjs.com/package/@three-ws/pose">npm</a><a href="llms.txt">llms.txt</a><a href="https://three.ws">three.ws</a></nav>
 </div></header>
 <section class="hero">
 <h1>@three-ws/pose</h1>
 <p>Deterministic, named pose seeds for rigged 3D avatars. Map a natural-language prompt to a stable seed + full Euler joint-rotation map from the three.ws pose-studio preset library.</p>
 <div class="install" role="group" aria-label="Install command"><code>npm install @three-ws/pose</code><button type="button" data-copy="npm install @three-ws/pose">Copy</button></div>
-<div class="cta"><a class="pri" href="https://github.com/nirholas/three-ws-pose">View on GitHub</a><a href="https://github.com/nirholas/three-ws-pose/stargazers">Star the repo</a></div>
+<div class="cta"><a class="pri" href="https://github.com/threews/three-ws-pose">View on GitHub</a><a href="https://github.com/threews/three-ws-pose/stargazers">Star the repo</a></div>
 </section>
 <div class="layout">
 <main id="content"><p align="center"><strong>Turn a phrase into a pose — a deterministic seed plus the full joint-rotation map for a rigged 3D avatar.</strong></p><p align="center">
@@ -434,7 +434,7 @@ computes locally.</p>
 </main>
 <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#why">Why</a></li><li><a href="#install">Install</a></li><li><a href="#quick-start">Quick start</a></li><li><a href="#api">API</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#errors-edge-cases">Errors &amp; edge cases</a></li><li><a href="#examples">Examples</a></li><li><a href="#related">Related</a></li></ul></nav>
 </div>
-<footer><div class="foot-in"><span>Apache-2.0 licensed</span><a href="https://github.com/nirholas/three-ws-pose/issues">Issues</a><a href="https://github.com/nirholas/three-ws-pose/blob/main/CONTRIBUTING.md">Contributing</a><a href="https://github.com/nirholas/three-ws-pose/security/policy">Security</a><a href="https://three.ws">Part of three.ws</a></div></footer>
+<footer><div class="foot-in"><span>Apache-2.0 licensed</span><a href="https://github.com/threews/three-ws-pose/issues">Issues</a><a href="https://github.com/threews/three-ws-pose/blob/main/CONTRIBUTING.md">Contributing</a><a href="https://github.com/threews/three-ws-pose/security/policy">Security</a><a href="https://three.ws">Part of three.ws</a></div></footer>
 <script>document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
 var t=b.getAttribute('data-copy');var done=function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1400)};
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){})}

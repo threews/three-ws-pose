@@ -35,4 +35,4 @@ Scripts:
 
 ## Source of truth
 
-This repository is a generated mirror of `packages` in https://github.com/nirholas/three.ws. Open issues here; send substantial changes as a pull request here or upstream.
+This repository is a generated mirror of `packages` in https://github.com/threews/three.ws. Open issues here; send substantial changes as a pull request here or upstream.
